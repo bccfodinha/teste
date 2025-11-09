@@ -1,0 +1,63 @@
+game_id,date,home_team_code,away_team_code,home_team_name,away_team_name,home_score,away_score,arena,city,season,status
+15529,2025-10-21T23:30:00.000Z,OKC,HOU,Oklahoma City Thunder,Houston Rockets,125.0,124.0,Paycom Center,Oklahoma City,2025,Finished
+15530,2025-10-22T02:00:00.000Z,LAL,GSW,Los Angeles Lakers,Golden State Warriors,109.0,119.0,crypto.com Arena,Los Angeles,2025,Finished
+15531,2025-10-22T23:00:00.000Z,NYK,CLE,New York Knicks,Cleveland Cavaliers,119.0,111.0,Madison Square Garden,New York,2025,Finished
+15532,2025-10-22T23:00:00.000Z,CHA,BKN,Charlotte Hornets,Brooklyn Nets,136.0,117.0,Spectrum Center,Charlotte,2025,Finished
+15533,2025-10-22T23:00:00.000Z,ORL,MIA,Orlando Magic,Miami Heat,125.0,121.0,Kia Center,Orlando,2025,Finished
+15534,2025-10-22T23:30:00.000Z,ATL,TOR,Atlanta Hawks,Toronto Raptors,118.0,138.0,State Farm Arena,Atlanta,2025,Finished
+15535,2025-10-22T23:30:00.000Z,BOS,PHI,Boston Celtics,Philadelphia 76ers,116.0,117.0,TD Garden,Boston,2025,Finished
+15536,2025-10-23T00:00:00.000Z,CHI,DET,Chicago Bulls,Detroit Pistons,115.0,111.0,United Center,Chicago,2025,Finished
+15537,2025-10-23T00:00:00.000Z,MEM,NOP,Memphis Grizzlies,New Orleans Pelicans,128.0,122.0,FedExForum,Memphis,2025,Finished
+15538,2025-10-23T00:00:00.000Z,MIL,WAS,Milwaukee Bucks,Washington Wizards,133.0,120.0,Fiserv Forum,Milwaukee,2025,Finished
+15539,2025-10-23T01:00:00.000Z,UTA,LAC,Utah Jazz,LA Clippers,129.0,108.0,Delta Center,Salt Lake City,2025,Finished
+15540,2025-10-23T01:47:00.000Z,DAL,SAS,Dallas Mavericks,San Antonio Spurs,92.0,125.0,American Airlines Center,Dallas,2025,Finished
+15541,2025-10-23T02:00:00.000Z,PHX,SAC,Phoenix Suns,Sacramento Kings,120.0,116.0,Mortgage Matchup Center,Phoenix,2025,Finished
+15542,2025-10-23T02:00:00.000Z,POR,MIN,Portland Trail Blazers,Minnesota Timberwolves,114.0,118.0,Moda Center,Portland,2025,Finished
+15543,2025-10-23T23:30:00.000Z,IND,OKC,Indiana Pacers,Oklahoma City Thunder,135.0,141.0,Gainbridge Fieldhouse,Indianapolis,2025,Finished
+15544,2025-10-24T02:00:00.000Z,GSW,DEN,Golden State Warriors,Denver Nuggets,137.0,131.0,Chase Center,San Francisco,2025,Finished
+15545,2025-10-24T23:00:00.000Z,ORL,ATL,Orlando Magic,Atlanta Hawks,107.0,111.0,Kia Center,Orlando,2025,Finished
+15546,2025-10-24T23:30:00.000Z,BKN,CLE,Brooklyn Nets,Cleveland Cavaliers,124.0,131.0,Barclays Center,Brooklyn,2025,Finished
+15547,2025-10-24T23:30:00.000Z,NYK,BOS,New York Knicks,Boston Celtics,105.0,95.0,Madison Square Garden,New York,2025,Finished
+15548,2025-10-24T22:30:00.000Z,TOR,MIL,Toronto Raptors,Milwaukee Bucks,116.0,122.0,Scotiabank Arena,Toronto,2025,Finished
+15549,2025-10-25T00:00:00.000Z,HOU,DET,Houston Rockets,Detroit Pistons,111.0,115.0,Toyota Center (Houston),Houston,2025,Finished
+15550,2025-10-25T00:00:00.000Z,MEM,MIA,Memphis Grizzlies,Miami Heat,114.0,146.0,FedExForum,Memphis,2025,Finished
+15551,2025-10-25T00:00:00.000Z,NOP,SAS,New Orleans Pelicans,San Antonio Spurs,116.0,120.0,Smoothie King Center,New Orleans,2025,Finished
+15552,2025-10-25T00:30:00.000Z,DAL,WAS,Dallas Mavericks,Washington Wizards,107.0,117.0,American Airlines Center,Dallas,2025,Finished
+15553,2025-10-25T02:00:00.000Z,LAL,MIN,Los Angeles Lakers,Minnesota Timberwolves,128.0,110.0,crypto.com Arena,Los Angeles,2025,Finished
+15554,2025-10-25T02:00:00.000Z,POR,GSW,Portland Trail Blazers,Golden State Warriors,139.0,119.0,Moda Center,Portland,2025,Finished
+15555,2025-10-25T02:00:00.000Z,SAC,UTA,Sacramento Kings,Utah Jazz,105.0,104.0,Golden 1 Center,Sacramento,2025,Finished
+15556,2025-10-25T02:30:00.000Z,LAC,PHX,LA Clippers,Phoenix Suns,129.0,102.0,Intuit Dome,Inglewood,2025,Finished
+15557,2025-10-25T23:00:00.000Z,ORL,CHI,Orlando Magic,Chicago Bulls,98.0,110.0,Kia Center,Orlando,2025,Finished
+15558,2025-10-25T23:30:00.000Z,ATL,OKC,Atlanta Hawks,Oklahoma City Thunder,100.0,117.0,State Farm Arena,Atlanta,2025,Finished
+15559,2025-10-25T23:30:00.000Z,PHI,CHA,Philadelphia 76ers,Charlotte Hornets,125.0,121.0,Xfinity Mobile Arena,Philadelphia,2025,Finished
+15560,2025-10-26T00:00:00.000Z,MEM,IND,Memphis Grizzlies,Indiana Pacers,128.0,103.0,FedExForum,Memphis,2025,Finished
+15561,2025-10-26T01:00:00.000Z,DEN,PHX,Denver Nuggets,Phoenix Suns,133.0,111.0,Ball Arena,Denver,2025,Finished
+15562,2025-10-26T18:00:00.000Z,SAS,BKN,San Antonio Spurs,Brooklyn Nets,118.0,107.0,Frost Bank Center,San Antonio,2025,Finished
+15563,2025-10-26T19:30:00.000Z,DET,BOS,Detroit Pistons,Boston Celtics,119.0,113.0,Little Caesars Arena,Detroit,2025,Finished
+15564,2025-10-26T22:00:00.000Z,CLE,MIL,Cleveland Cavaliers,Milwaukee Bucks,118.0,113.0,Rocket Arena,Cleveland,2025,Finished
+15565,2025-10-26T22:00:00.000Z,MIA,NYK,Miami Heat,New York Knicks,115.0,107.0,Kaseya Center,Miami,2025,Finished
+15566,2025-10-26T22:00:00.000Z,WAS,CHA,Washington Wizards,Charlotte Hornets,113.0,139.0,Capital One Arena,Washington,2025,Finished
+15567,2025-10-26T23:00:00.000Z,MIN,IND,Minnesota Timberwolves,Indiana Pacers,114.0,110.0,Target Center,Minneapolis,2025,Finished
+15568,2025-10-26T23:30:00.000Z,DAL,TOR,Dallas Mavericks,Toronto Raptors,139.0,129.0,American Airlines Center,Dallas,2025,Finished
+15569,2025-10-27T01:00:00.000Z,LAC,POR,LA Clippers,Portland Trail Blazers,114.0,107.0,Intuit Dome,Inglewood,2025,Finished
+15570,2025-10-27T01:00:00.000Z,SAC,LAL,Sacramento Kings,Los Angeles Lakers,120.0,127.0,Golden 1 Center,Sacramento,2025,Finished
+15571,2025-10-27T23:00:00.000Z,DET,CLE,Detroit Pistons,Cleveland Cavaliers,95.0,116.0,Little Caesars Arena,Detroit,2025,Finished
+15572,2025-10-27T23:00:00.000Z,PHI,ORL,Philadelphia 76ers,Orlando Magic,136.0,124.0,Xfinity Mobile Arena,Philadelphia,2025,Finished
+15573,2025-10-28T00:00:00.000Z,CHI,ATL,Chicago Bulls,Atlanta Hawks,128.0,123.0,United Center,Chicago,2025,Finished
+15574,2025-10-28T00:00:00.000Z,HOU,BKN,Houston Rockets,Brooklyn Nets,137.0,109.0,Toyota Center (Houston),Houston,2025,Finished
+15575,2025-10-28T00:00:00.000Z,NOP,BOS,New Orleans Pelicans,Boston Celtics,90.0,122.0,Smoothie King Center,New Orleans,2025,Finished
+15576,2025-10-28T00:00:00.000Z,SAS,TOR,San Antonio Spurs,Toronto Raptors,121.0,103.0,Frost Bank Center,San Antonio,2025,Finished
+15577,2025-10-28T00:30:00.000Z,DAL,OKC,Dallas Mavericks,Oklahoma City Thunder,94.0,101.0,American Airlines Center,Dallas,2025,Finished
+15578,2025-10-28T01:00:00.000Z,UTA,PHX,Utah Jazz,Phoenix Suns,138.0,134.0,Delta Center,Salt Lake City,2025,Finished
+15579,2025-10-28T01:30:00.000Z,MIN,DEN,Minnesota Timberwolves,Denver Nuggets,114.0,127.0,Target Center,Minneapolis,2025,Finished
+15580,2025-10-28T02:00:00.000Z,GSW,MEM,Golden State Warriors,Memphis Grizzlies,131.0,118.0,Chase Center,San Francisco,2025,Finished
+15581,2025-10-28T02:30:00.000Z,LAL,POR,Los Angeles Lakers,Portland Trail Blazers,108.0,122.0,crypto.com Arena,Los Angeles,2025,Finished
+15582,2025-10-28T23:00:00.000Z,WAS,PHI,Washington Wizards,Philadelphia 76ers,134.0,139.0,Capital One Arena,Washington,2025,Finished
+15583,2025-10-28T23:30:00.000Z,MIA,CHA,Miami Heat,Charlotte Hornets,144.0,117.0,Kaseya Center,Miami,2025,Finished
+15584,2025-10-29T00:00:00.000Z,MIL,NYK,Milwaukee Bucks,New York Knicks,121.0,111.0,Fiserv Forum,Milwaukee,2025,Finished
+15585,2025-10-29T00:00:00.000Z,OKC,SAC,Oklahoma City Thunder,Sacramento Kings,107.0,101.0,Paycom Center,Oklahoma City,2025,Finished
+15586,2025-10-29T03:00:00.000Z,GSW,LAC,Golden State Warriors,LA Clippers,98.0,79.0,Chase Center,San Francisco,2025,Finished
+15587,2025-10-29T23:00:00.000Z,BOS,CLE,Boston Celtics,Cleveland Cavaliers,,,TD Garden,Boston,2025,Scheduled
+15588,2025-10-29T23:00:00.000Z,DET,ORL,Detroit Pistons,Orlando Magic,,,Little Caesars Arena,Detroit,2025,Scheduled
+15589,2025-10-29T23:30:00.000Z,BKN,ATL,Brooklyn Nets,Atlanta Hawks,,,Barclays Center,Brooklyn,2025,Scheduled
+15590,2025-10-29T22:30:00.000Z,TOR,HOU,Toronto Raptors,Houston Rockets,,,Scotiabank Arena,Toronto,2025,Scheduled

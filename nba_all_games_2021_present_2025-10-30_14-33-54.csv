@@ -1,0 +1,16 @@
+game_id,date,home_team_code,away_team_code,home_team_name,away_team_name,home_score,away_score,arena,city,season,status
+15598,2025-10-31T00:00:00.000Z,MIL,GSW,Milwaukee Bucks,Golden State Warriors,,,Fiserv Forum,Milwaukee,2025,Scheduled
+15599,2025-10-31T00:00:00.000Z,OKC,WAS,Oklahoma City Thunder,Washington Wizards,,,Paycom Center,Oklahoma City,2025,Scheduled
+15600,2025-10-31T00:30:00.000Z,SAS,MIA,San Antonio Spurs,Miami Heat,,,Frost Bank Center,San Antonio,2025,Scheduled
+15601,2025-10-31T23:00:00.000Z,IND,ATL,Indiana Pacers,Atlanta Hawks,,,Gainbridge Fieldhouse,Indianapolis,2025,Scheduled
+15602,2025-10-31T23:00:00.000Z,PHI,BOS,Philadelphia 76ers,Boston Celtics,,,Xfinity Mobile Arena,Philadelphia,2025,Scheduled
+15603,2025-10-31T23:30:00.000Z,CLE,TOR,Cleveland Cavaliers,Toronto Raptors,,,Rocket Arena,Cleveland,2025,Scheduled
+15604,2025-11-01T00:00:00.000Z,CHI,NYK,Chicago Bulls,New York Knicks,,,United Center,Chicago,2025,Scheduled
+15605,2025-11-01T01:30:00.000Z,MEM,LAL,Memphis Grizzlies,Los Angeles Lakers,,,FedExForum,Memphis,2025,Scheduled
+15606,2025-11-01T02:00:00.000Z,PHX,UTA,Phoenix Suns,Utah Jazz,,,Mortgage Matchup Center,Phoenix,2025,Scheduled
+15607,2025-11-01T02:00:00.000Z,POR,DEN,Portland Trail Blazers,Denver Nuggets,,,Moda Center,Portland,2025,Scheduled
+15608,2025-11-01T02:30:00.000Z,LAC,NOP,LA Clippers,New Orleans Pelicans,,,Intuit Dome,Inglewood,2025,Scheduled
+15609,2025-11-01T21:00:00.000Z,MIL,SAC,Milwaukee Bucks,Sacramento Kings,,,Fiserv Forum,Milwaukee,2025,Scheduled
+15610,2025-11-01T22:00:00.000Z,CHA,MIN,Charlotte Hornets,Minnesota Timberwolves,,,Spectrum Center,Charlotte,2025,Scheduled
+15611,2025-11-01T23:00:00.000Z,IND,GSW,Indiana Pacers,Golden State Warriors,,,Gainbridge Fieldhouse,Indianapolis,2025,Scheduled
+15612,2025-11-01T23:00:00.000Z,WAS,ORL,Washington Wizards,Orlando Magic,,,Capital One Arena,Washington,2025,Scheduled
